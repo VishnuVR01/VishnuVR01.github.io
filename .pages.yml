@@ -1,0 +1,59 @@
+media:
+  input: public/img/uploads
+  output: img/uploads
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: content/posts
+    view:
+      fields: [title, category, date, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: category
+        label: Topic
+        type: select
+        required: true
+        options:
+          values: [Engineering, AI, Markets, Career]
+      - { name: summary, label: One-line summary, type: text }
+      - { name: draft, label: Keep as draft (not shown on the site), type: boolean, default: false }
+      - { name: body, label: Post, type: rich-text }
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    filename: "{primary}.md"
+    view:
+      fields: [title, group, order]
+      primary: title
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: subtitle, label: Subtitle, type: string }
+      - name: group
+        label: Group
+        type: select
+        required: true
+        options:
+          values: [Data and AI, Research, Mechanical engineering]
+      - { name: order, label: Order (1 is first), type: number }
+      - { name: year, label: Year, type: string }
+      - { name: tools, label: Tools and methods, type: string }
+      - { name: image, label: Image file name in public/img, type: string }
+      - { name: imageAlt, label: Image description, type: string }
+      - { name: chart, label: Show the bearing chart, type: boolean }
+      - { name: summary, label: Summary, type: text }
+      - name: links
+        label: Links
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: url, label: Address, type: string }
+      - { name: body, label: Case study, type: rich-text }

@@ -1,0 +1,575 @@
+{
+ "form": "https://forms.gle/X9XkzAEwztjZjuHGA",
+ "topics": [
+  {
+   "id": "drawing",
+   "title": "Engineering drawing",
+   "figure": "projection",
+   "notes": [
+    "A drawing is how a designer talks to a workshop. **Isometric** drawings show three faces of an object at once, with the axes 120° apart, so the shape is easy to picture. **Orthographic** drawings give separate flat views, usually front, top and side, so every dimension can be read exactly.",
+    "The views can be arranged in two ways. In **first angle** projection the object sits between you and the plane, so the top view lands below the front view. In **third angle** the plane sits between you and the object, so the top view lands above. First angle is usual in Europe and India, third angle in the United States. The symbol in the title block tells you which one you are reading."
+   ],
+   "links": [
+    {
+     "title": "Notes: introduction to drawing",
+     "url": "https://drive.google.com/file/d/13_MK9n2n7cDaJwkG_pnSxX28n3gqMvAd/view?usp=sharing",
+     "kind": "Notes"
+    },
+    {
+     "title": "Isometric projection, Civil Jungle",
+     "url": "https://civiljungle.com/isometric-projection/",
+     "kind": "Article"
+    },
+    {
+     "title": "Isometric drawing, Britannica",
+     "url": "https://www.britannica.com/topic/isometric-drawing",
+     "kind": "Article"
+    },
+    {
+     "title": "Isometric projection, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Isometric_projection",
+     "kind": "Article"
+    },
+    {
+     "title": "Orthographic projection, Britannica",
+     "url": "https://www.britannica.com/technology/orthographic-projection-engineering",
+     "kind": "Article"
+    },
+    {
+     "title": "Orthographic projection, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Orthographic_projection",
+     "kind": "Article"
+    },
+    {
+     "title": "First and third angle compared, GeeksforGeeks",
+     "url": "https://www.geeksforgeeks.org/difference-between-first-angle-projection-and-third-angle-projection/",
+     "kind": "Article"
+    },
+    {
+     "title": "First and third angle views, GD&T Basics",
+     "url": "https://www.gdandtbasics.com/first-vs-third-angle-orthographic-views/",
+     "kind": "Article"
+    },
+    {
+     "title": "First and third angle projection, part one",
+     "url": "https://www.youtube.com/watch?v=mcxUTNkSyp4",
+     "kind": "Video"
+    },
+    {
+     "title": "First and third angle projection, part two",
+     "url": "https://www.youtube.com/watch?v=bk2E8P33Ztc",
+     "kind": "Video"
+    }
+   ]
+  },
+  {
+   "id": "fits",
+   "title": "Limits, fits and tolerances",
+   "figure": "fits",
+   "notes": [
+    "Nothing can be made to an exact size, so a drawing gives two **limits**: the largest and smallest size that will still work. The gap between them is the **tolerance**. A tighter tolerance costs more to make.",
+    "A **fit** describes how two mating parts go together. In a clearance fit the shaft is always smaller than the hole. In an interference fit it is always larger and has to be pressed or shrunk in. A transition fit can turn out either way.",
+    "Tolerance can sit on one side of the basic size (**unilateral**) or on both sides (**bilateral**). A **compound** tolerance comes from several dimensions together, and a **geometric** tolerance controls how one feature relates to another."
+   ],
+   "links": [
+    {
+     "title": "Notes: limits, fits and tolerances, part one",
+     "url": "https://drive.google.com/file/d/1D64NkXzBA3g0l1xboyaSwFMCYuCH0kNo/view?usp=sharing",
+     "kind": "Notes"
+    },
+    {
+     "title": "Notes: limits, fits and tolerances, part two",
+     "url": "https://drive.google.com/file/d/1LhK0y_XQWB-BBFDPGTDRdyb2Lkm7vhew/view?usp=sharing",
+     "kind": "Notes"
+    },
+    {
+     "title": "Course page, IASRI",
+     "url": "http://ecoursesonline.iasri.res.in/mod/page/view.php?id=2799",
+     "kind": "Course"
+    },
+    {
+     "title": "Limits and fits, Fractory",
+     "url": "https://fractory.com/limits-and-fits/",
+     "kind": "Article"
+    },
+    {
+     "title": "Limits, fits and tolerances explained",
+     "url": "https://www.youtube.com/watch?v=joBy4BoJszo",
+     "kind": "Video"
+    }
+   ]
+  },
+  {
+   "id": "gdt",
+   "title": "Geometric dimensioning and tolerancing",
+   "notes": [
+    "GD&T is a shared language of symbols for saying how much a part may depart from perfect geometry: how flat, how round, how square, how far out of position. It lets the designer be strict where the function depends on it and relaxed everywhere else, which makes parts cheaper to produce."
+   ],
+   "links": [
+    {
+     "title": "GD&T overview, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Geometric_dimensioning_and_tolerancing",
+     "kind": "Article"
+    },
+    {
+     "title": "GD&T 101, Fictiv",
+     "url": "https://www.fictiv.com/articles/gdt-101-an-introduction-to-geometric-dimensioning-and-tolerancing",
+     "kind": "Article"
+    },
+    {
+     "title": "GD&T guide, Formlabs",
+     "url": "https://formlabs.com/asia/blog/gdt-geometric-dimensioning-and-tolerancing/",
+     "kind": "Article"
+    },
+    {
+     "title": "Advantages of GD&T, Ardel Engineering",
+     "url": "https://www.ardelengineering.com/blog/advantages-of-proper-use-of-gd-t",
+     "kind": "Article"
+    },
+    {
+     "title": "Why use GD&T, Technia",
+     "url": "https://www.technia.com/blog/why-use-geometric-dimensioning-tolerancing-gdt/",
+     "kind": "Article"
+    },
+    {
+     "title": "GD&T explained, part one",
+     "url": "https://www.youtube.com/watch?v=M0bVXXmXXdI",
+     "kind": "Video"
+    },
+    {
+     "title": "GD&T explained, part two",
+     "url": "https://www.youtube.com/watch?v=P5GT9ZSRYl0",
+     "kind": "Video"
+    }
+   ]
+  },
+  {
+   "id": "machining",
+   "title": "Non-traditional machining",
+   "notes": [
+    "Some materials are too hard, and some shapes too fine, for a cutting tool. Non-traditional processes remove material with mechanical, thermal, electrical or chemical energy instead. Examples are water jet cutting, laser machining, electrical discharge machining and electrochemical machining."
+   ],
+   "links": [
+    {
+     "title": "Notes: non-traditional machining",
+     "url": "https://docs.google.com/document/d/19g4MPLqTI2LddBpOLXzq5hx61ROZu88w/edit?usp=sharing",
+     "kind": "Notes"
+    }
+   ]
+  },
+  {
+   "id": "materials",
+   "title": "Engineering materials",
+   "notes": [
+    "**Steel** is an alloy of iron and carbon, often with other elements added. Small changes in composition or heat treatment give very different properties, which is why there are thousands of grades. Low-carbon steel bends and welds easily. More carbon makes it harder and less forgiving. Chromium, at roughly 10.5% or more, makes it stainless.",
+    "When you compare **metals**, start with density, melting point, crystal structure and thermal conductivity. They explain much of why a metal is chosen for one job and avoided for another."
+   ],
+   "links": []
+  },
+  {
+   "id": "software",
+   "title": "Software worth knowing",
+   "notes": [
+    "You don't need every CAD package. Learn one solid modeller well and the next comes quickly. Most vendors offer a student edition."
+   ],
+   "links": [
+    {
+     "title": "SOLIDWORKS",
+     "url": "https://www.solidworks.com/",
+     "kind": "Software"
+    },
+    {
+     "title": "SOLIDWORKS for students",
+     "url": "https://www.solidworks.com/product/students",
+     "kind": "Student edition"
+    },
+    {
+     "title": "SOLIDWORKS student support",
+     "url": "https://www.solidworks.com/support/student",
+     "kind": "Student edition"
+    },
+    {
+     "title": "CATIA",
+     "url": "https://www.3ds.com/products-services/catia/",
+     "kind": "Software"
+    },
+    {
+     "title": "CATIA student edition",
+     "url": "https://academy.3ds.com/en/software/catia-v5-student-edition",
+     "kind": "Student edition"
+    },
+    {
+     "title": "PTC Creo",
+     "url": "https://www.ptc.com/en/products/creo",
+     "kind": "Software"
+    },
+    {
+     "title": "PTC Creo for students",
+     "url": "https://www.ptc.com/en/products/education/free-software/creo-college-download",
+     "kind": "Student edition"
+    },
+    {
+     "title": "Installing the Creo student version",
+     "url": "https://www.youtube.com/watch?v=fvek5DXHPUU",
+     "kind": "Video"
+    },
+    {
+     "title": "Ansys",
+     "url": "https://www.ansys.com/en-in",
+     "kind": "Software"
+    },
+    {
+     "title": "Ansys for students",
+     "url": "https://www.ansys.com/en-in/academic/students",
+     "kind": "Student edition"
+    },
+    {
+     "title": "AutoCAD",
+     "url": "https://www.autodesk.com/products/autocad/overview",
+     "kind": "Software"
+    },
+    {
+     "title": "Autodesk Fusion",
+     "url": "https://www.autodesk.in/products/fusion-360/overview",
+     "kind": "Software"
+    },
+    {
+     "title": "Fusion for students",
+     "url": "https://www.autodesk.in/campaigns/education/fusion-360",
+     "kind": "Student edition"
+    },
+    {
+     "title": "Siemens NX",
+     "url": "https://www.plm.automation.siemens.com/global/en/products/nx/",
+     "kind": "Software"
+    },
+    {
+     "title": "NX student edition",
+     "url": "https://blogs.sw.siemens.com/nx-design/nx-student-edition-free-download/",
+     "kind": "Student edition"
+    }
+   ]
+  },
+  {
+   "id": "cad-courses",
+   "title": "CAD courses and tutorials",
+   "notes": [
+    "Pick one course and finish it, then model something you can hold in your hand. Measuring a real part teaches more than another tutorial."
+   ],
+   "links": [
+    {
+     "title": "Learn SOLIDWORKS",
+     "url": "https://learnsolidworks.com/",
+     "kind": "Course"
+    },
+    {
+     "title": "Free AutoCAD courses, Udemy",
+     "url": "https://www.udemy.com/topic/autocad/free/",
+     "kind": "Course"
+    },
+    {
+     "title": "SOLIDWORKS courses, Udemy",
+     "url": "https://www.udemy.com/courses/search/?src=ukw&q=Solidworks",
+     "kind": "Course"
+    },
+    {
+     "title": "CATIA courses, Udemy",
+     "url": "https://www.udemy.com/courses/search/?src=ukw&q=CATIA",
+     "kind": "Course"
+    },
+    {
+     "title": "Ansys courses, Udemy",
+     "url": "https://www.udemy.com/courses/search/?src=ukw&q=ansys",
+     "kind": "Course"
+    },
+    {
+     "title": "AutoCAD tutorials, SourceCAD",
+     "url": "https://www.thesourcecad.com/autocad-tutorials/",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "Free content, SourceCAD",
+     "url": "https://www.thesourcecad.com/free-content/",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "CAD courses, Coursera",
+     "url": "https://www.coursera.org/courses?query=cad",
+     "kind": "Course"
+    },
+    {
+     "title": "AutoCAD, LinkedIn Learning",
+     "url": "https://www.linkedin.com/learning/topics/autocad",
+     "kind": "Course"
+    },
+    {
+     "title": "AutoCAD, Skillshare",
+     "url": "https://www.skillshare.com/browse/autocad",
+     "kind": "Course"
+    },
+    {
+     "title": "AutoCAD, LearnVern",
+     "url": "https://www.learnvern.com/course/autocad-tutorial",
+     "kind": "Course"
+    },
+    {
+     "title": "AutoCAD for beginners, Infratech",
+     "url": "https://www.infratechcivil.com/courses/Free-AutoCAD-online-training-course-Beginners",
+     "kind": "Course"
+    },
+    {
+     "title": "myCADsite",
+     "url": "https://www.mycadsite.com/tutorials.html",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "Cadalyst",
+     "url": "https://www.cadalyst.com/software-tutorials",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "CADTutor",
+     "url": "http://www.cadtutor.net/",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "Tutorial45",
+     "url": "https://tutorial45.com/autocad-tutorial/",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "All About CAD",
+     "url": "https://allaboutcad.com/blog/",
+     "kind": "Blog"
+    },
+    {
+     "title": "12CAD",
+     "url": "https://www.computeraideddesignguide.com/",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "CAD Setter Out",
+     "url": "https://cadsetterout.com/",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "CADoasis",
+     "url": "https://cadoasis.com/",
+     "kind": "Tutorials"
+    },
+    {
+     "title": "Draftsperson.net",
+     "url": "https://blog.draftsperson.net/category/autocad-tutorials/",
+     "kind": "Blog"
+    },
+    {
+     "title": "Lynn Allen's blog",
+     "url": "https://lynn.blogs.com/",
+     "kind": "Blog"
+    },
+    {
+     "title": "AutoCAD Tips",
+     "url": "https://autocadtips1.com/",
+     "kind": "Blog"
+    },
+    {
+     "title": "CAD Notes",
+     "url": "https://www.cad-notes.com/category/autocad/",
+     "kind": "Blog"
+    },
+    {
+     "title": "The CAD Geek",
+     "url": "https://thecadgeek.com/",
+     "kind": "Blog"
+    },
+    {
+     "title": "Through the Interface",
+     "url": "https://through-the-interface.typepad.com/",
+     "kind": "Blog"
+    },
+    {
+     "title": "Autodesk blogs",
+     "url": "https://www.autodesk.com/blogs",
+     "kind": "Blog"
+    },
+    {
+     "title": "Autodesk University",
+     "url": "https://www.autodesk.com/autodesk-university/",
+     "kind": "Course"
+    },
+    {
+     "title": "Autodesk community",
+     "url": "https://www.autodesk.com/community",
+     "kind": "Community"
+    },
+    {
+     "title": "AutoCAD tutorials, Autodesk",
+     "url": "https://www.autodesk.in/campaigns/autocad-tutorials",
+     "kind": "Tutorials"
+    }
+   ]
+  },
+  {
+   "id": "channels",
+   "title": "YouTube channels",
+   "notes": [],
+   "links": [
+    {
+     "title": "CAD CAM Tutorial",
+     "url": "https://www.youtube.com/c/CADCAMTUTORIAL/videos",
+     "kind": "Channel"
+    },
+    {
+     "title": "CAD CAM Tutorials",
+     "url": "https://www.youtube.com/user/caddsoftsolutions/videos",
+     "kind": "Channel"
+    },
+    {
+     "title": "CAD Career",
+     "url": "https://www.youtube.com/channel/UCVeZhekbhV-jP4sfHVYlvhQ/videos",
+     "kind": "Channel"
+    },
+    {
+     "title": "Solid Master",
+     "url": "https://www.youtube.com/channel/UCK6IzbrKF1VpR4pIVr_hVxQ/videos",
+     "kind": "Channel"
+    },
+    {
+     "title": "Alex's Engineering",
+     "url": "https://www.youtube.com/channel/UC_rYBU0shE93_7013SVFOqA/videos",
+     "kind": "Channel"
+    },
+    {
+     "title": "CAO Tutorial",
+     "url": "https://www.youtube.com/channel/UCkaTSKB8xXFohPjHbSHQszQ/playlists",
+     "kind": "Channel"
+    },
+    {
+     "title": "Ansys Tutor",
+     "url": "https://www.youtube.com/c/AnsysTutor/videos",
+     "kind": "Channel"
+    },
+    {
+     "title": "Tutorials Engineer",
+     "url": "https://www.youtube.com/channel/UCIAbHzXf2p8FbFCP1Q7fb4w/videos",
+     "kind": "Channel"
+    },
+    {
+     "title": "Skill Lync",
+     "url": "https://www.youtube.com/user/edxengine/videos",
+     "kind": "Channel"
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "title": "Books",
+   "notes": [],
+   "links": [
+    {
+     "title": "AutoCAD 2022 for Beginners",
+     "url": "https://www.amazon.com/dp/B0939M9N72",
+     "kind": "Book"
+    },
+    {
+     "title": "AutoCAD 2020 Beginning and Intermediate",
+     "url": "https://www.amazon.com/dp/168392391X",
+     "kind": "Book"
+    },
+    {
+     "title": "CAD books, Amazon",
+     "url": "https://www.amazon.com/s?k=CAD+books",
+     "kind": "Book"
+    },
+    {
+     "title": "CAD and CAM books for Kindle, Amazon India",
+     "url": "https://www.amazon.in/s?k=CAD+CAM&i=digital-text",
+     "kind": "Book"
+    },
+    {
+     "title": "CAD and CAM books, Flipkart",
+     "url": "https://www.flipkart.com/search?q=cad+cam+book",
+     "kind": "Book"
+    }
+   ]
+  },
+  {
+   "id": "python",
+   "title": "Python for engineers",
+   "notes": [
+    "Python is worth an engineer's time because the hard parts are already written. Start with **NumPy**, **pandas** and **SciPy** for calculations and test data, and **Matplotlib** or **Seaborn** for plots.",
+    "For machine learning, use **scikit-learn** first, then **Keras**, **TensorFlow** or **PyTorch** when the problem needs them. To automate repetitive work, look at **Requests**, **Beautiful Soup** and **Selenium** for the web, and **PyAutoGUI** or **Pywinauto** for desktop programs."
+   ],
+   "links": []
+  },
+  {
+   "id": "communities",
+   "title": "Societies and communities",
+   "notes": [
+    "The **American Society of Mechanical Engineers**, founded in 1880, writes many of the codes and standards that mechanical engineers work to. Its student resources are a good place to begin."
+   ],
+   "links": [
+    {
+     "title": "ASME",
+     "url": "https://www.asme.org/",
+     "kind": "Society"
+    },
+    {
+     "title": "ASME student resources",
+     "url": "https://www.asme.org/codes-standards/training-and-events/engineering-student-resources",
+     "kind": "Society"
+    },
+    {
+     "title": "ASME history, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/American_Society_of_Mechanical_Engineers",
+     "kind": "Article"
+    },
+    {
+     "title": "SolidWorks",
+     "url": "https://www.facebook.com/groups/2405941391/",
+     "kind": "Facebook group"
+    },
+    {
+     "title": "SOLIDWORKS users",
+     "url": "https://www.facebook.com/groups/701862776541967/",
+     "kind": "Facebook group"
+    },
+    {
+     "title": "SolidWorks and Mastercam",
+     "url": "https://www.facebook.com/groups/1683841748502880/",
+     "kind": "Facebook group"
+    },
+    {
+     "title": "CAD Designers",
+     "url": "https://www.facebook.com/groups/451347761559721/",
+     "kind": "Facebook group"
+    },
+    {
+     "title": "CAD CAM Free Tutorials",
+     "url": "https://www.facebook.com/groups/cadcamfreetutorials/",
+     "kind": "Facebook group"
+    },
+    {
+     "title": "CAD CAM Tutorial",
+     "url": "https://www.facebook.com/groups/1680189212192883/",
+     "kind": "Facebook group"
+    },
+    {
+     "title": "ANSYS Workbench",
+     "url": "https://www.facebook.com/groups/AnsysWorkbench/",
+     "kind": "Facebook group"
+    },
+    {
+     "title": "ANSYS, CFD and CAD Modelling",
+     "url": "https://www.facebook.com/groups/104132223279463/",
+     "kind": "Facebook group"
+    },
+    {
+     "title": "Ansys Tutorials",
+     "url": "https://www.facebook.com/groups/180440169501656/",
+     "kind": "Facebook group"
+    }
+   ]
+  }
+ ]
+}

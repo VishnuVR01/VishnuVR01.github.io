@@ -1,0 +1,159 @@
+{
+  "bio": [
+    "I'm a mechanical engineer from India with a Master's in Maintenance Engineering from the University of Lancashire in the UK. It started with a childhood fascination for heavy machinery, and it has settled into one question: how do you know a machine is going to fail before it does?",
+    "I have come at that question from three sides. In the lab I tested how steel wears against steel. In parcel operations I have worked where every stoppage has a queue behind it. In code I turn sensor readings into something a maintenance team can act on.",
+    "Alongside that I research how organisations adopt AI responsibly: how to compare tools, how to write prompts people can reuse, and what the emerging rules in the EU, US and India mean in practice."
+  ],
+  "now": {
+    "title": "Phoenix Alpha",
+    "text": "I'm building Phoenix Alpha, an AI upskilling and implementation platform. It gathers AI regulations, governance frameworks and guidelines from around the world and turns them into clear knowledge packs for each role, backed by practical training and secure implementation support."
+  },
+  "experience": [
+    {
+      "role": "Acting Sortation Shift Manager (2IC)",
+      "org": "DPD UK, Preston",
+      "dates": "May 2023 to present",
+      "points": [
+        "Joined as an agency operative, became permanent in February 2024, took on Goods on Hold in November 2025 and stepped up as acting shift manager in April 2026.",
+        "Lead shift cover: labour allocation across permanent and agency colleagues, floor safety, trailer unloading and live escalations.",
+        "Reorganised a congested floor using 5S and FMEA principles. On an ordinary day the depot handles about 25,000 parcels. The old layout struggled when that reached 28,000. The new one can take 35,000 comfortably.",
+        "Sorted Goods on Hold by exception type, with labelled areas and colleagues trained on the process.",
+        "Documented repeat heavy-packaging failures and produced visual guidance that was passed to the seller."
+      ],
+      "volumes": {
+        "scale": 50000,
+        "bars": [
+          {
+            "label": "Usual day",
+            "value": 25000
+          },
+          {
+            "label": "Old layout under strain",
+            "value": 28000
+          },
+          {
+            "label": "Comfortable now",
+            "value": 35000,
+            "accent": true
+          },
+          {
+            "label": "Site design capacity",
+            "value": 50000
+          }
+        ],
+        "note": "Parcels a day, off-peak. Approximate figures."
+      }
+    },
+    {
+      "role": "Independent AI researcher",
+      "org": "Self-directed, remote",
+      "dates": "April 2024 to present",
+      "points": [
+        "Built a framework that scores more than 15 generative AI tools against 15 criteria.",
+        "Tested reusable prompt structures with different working roles in mind.",
+        "Follow how the EU, US and India are defining rules for AI."
+      ]
+    },
+    {
+      "role": "Mechanical design engineer intern",
+      "org": "European Universities in Egypt, New Capital City",
+      "dates": "June to July 2024",
+      "points": [
+        "Led the chassis design of an autonomous soil-health and pest-monitoring vehicle.",
+        "Helped train its crop-image classifier and connect it to a live web app."
+      ]
+    },
+    {
+      "role": "Community influencer intern",
+      "org": "UnSchool, remote",
+      "dates": "February to April 2021",
+      "points": [
+        "Student outreach, lead generation and enrolment conversations."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "MSc Maintenance Engineering, Merit",
+      "org": "University of Lancashire (formerly UCLan), UK",
+      "dates": "2023 to 2024"
+    },
+    {
+      "title": "BTech Mechanical Engineering, First Division",
+      "org": "Lovely Professional University, India. Minor in material science",
+      "dates": "2018 to 2022"
+    }
+  ],
+  "membership": "Associate Member of the Institution of Engineering and Technology (IET), UK. Joined as a student member in January 2024.",
+  "skills": [
+    {
+      "name": "Reliability and maintenance",
+      "items": "FMEA, fault tree analysis, root cause analysis, MTTR and MTBF, condition monitoring"
+    },
+    {
+      "name": "Mechanical design",
+      "items": "SolidWorks, PTC Creo, Fusion 360, GD&T, Ansys"
+    },
+    {
+      "name": "Materials",
+      "items": "Pin-on-disc wear testing, white light interferometry, Granta EduPack"
+    },
+    {
+      "name": "Data and AI",
+      "items": "Python, SQL, Excel, Power BI, Tableau, scikit-learn, TensorFlow and Keras, FastAPI, Streamlit"
+    },
+    {
+      "name": "Electronics",
+      "items": "Arduino, sensors and data collection"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Data Analytics",
+      "by": "Google",
+      "date": "July 2025",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/KQIHX1ONQ6CK"
+    },
+    {
+      "name": "Excel for Engineering Professionals",
+      "by": "LinkedIn Learning",
+      "date": "January 2024",
+      "url": "https://www.linkedin.com/learning/certificates/8667543f6e4c5b58ce3ee384d02a133e3b5561ab7c31cef67b7284cb7a4ca184"
+    },
+    {
+      "name": "Word Essential Training (Microsoft 365)",
+      "by": "LinkedIn Learning",
+      "date": "November 2023",
+      "url": "https://www.linkedin.com/learning/certificates/a0e9cc30314041252883f7b1170ccfff3644b71e60b110018b25ec60f43bbcea"
+    },
+    {
+      "name": "Microsoft Project Step by Step",
+      "by": "LinkedIn Learning, PMI",
+      "date": "October 2023",
+      "url": "https://www.linkedin.com/learning/certificates/6e5c8ce6b24989e8e8d79fa7a9a318e4693466575b46c24485050f805704e71e"
+    },
+    {
+      "name": "Sales Executive, Dealership (NSQF Level 3)",
+      "by": "Automotive Skills Development Council",
+      "date": "January 2021"
+    },
+    {
+      "name": "SolidWorks Mechanical Design, Professional (CSWP)",
+      "by": "Dassault Systèmes",
+      "date": "April 2021"
+    },
+    {
+      "name": "SolidWorks Mechanical Design, Associate",
+      "by": "Dassault Systèmes",
+      "date": "October 2020"
+    },
+    {
+      "name": "Digital Manufacturing with Fusion 360",
+      "by": "Autodesk, via Coursera",
+      "date": "May 2020",
+      "url": "https://www.coursera.org/account/accomplishments/certificate/VYW49FWNVRUR"
+    }
+  ],
+  "languages": "English, Telugu and Hindi.",
+  "award": "DPD DNA Award for Flexibility."
+}
